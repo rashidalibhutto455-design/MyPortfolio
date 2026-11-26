@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Apni Atta Chakki | Home Delivery</title>
+
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+ 
+<header class="header">
+  <div class="logo">🌾 MUHAMMAD YOUSIF ATTA CHAKKI</div>
+
+  <nav> 
+    <a href="#home">Home</a>
+    <a href="#products">Atta</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+
+<section id="home" class="hero">
+
+  <div class="hero-content">
+
+    <h1>Taza Atta Ab Aap Ke Ghar</h1>
+
+    <p>
+      Quality chakki atta — fresh grinding aur fast home delivery.
+    </p>
+
+    <a href="#order" class="btn">
+      Order Now
+    </a>
+
+  </div>
+
+</section>
+
+
+<section id="products" class="section">
+
+  <h2>Hamare Products</h2>
+
+  <div class="products">
+
+    <div class="product-card">
+
+      <h3>🌾 Chakki Atta</h3>
+
+      <p>Fresh wheat chakki atta</p>
+
+      <strong>Rs. 150/ KG</strong>
+
+    </div>
+
+
+    <div class="product-card">
+
+      <h3>🌾 Fine Atta</h3>
+
+      <p>Soft aur fresh atta</p>
+
+      <strong>Rs. 180 / KG</strong>
+
+    </div>
+
+
+    <div class="product-card">
+
+      <h3>🌾 Multigrain Atta</h3>
+
+      <p>Healthy multigrain atta</p>
+
+      <strong>Rs. 200 / KG</strong>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<section id="order" class="section order-section">
+
+  <h2>Online Order</h2>
+
+  <form id="orderForm">
+
+    <label>Customer Name</label>
+
+    <input
+      type="text"
+      id="name"
+      placeholder="Apna naam likhein"
+      required
+    >
+
+
+    <label>Mobile Number</label>
+
+    <input
+      type="tel"
+      id="phone"
+      placeholder="03XXXXXXXXX"
+      required
+    >
+
+
+    <label>Atta Select Karein</label>
+
+    <select id="product">
+
+      <option value="Chakki Atta" data-price="180">
+        Chakki Atta - Rs.180/KG
+      </option>
+
+      <option value="Fine Atta" data-price="200">
+        Fine Atta - Rs.200/KG
+      </option>
+
+      <option value="Multigrain Atta" data-price="250">
+        Multigrain Atta - Rs.250/KG
+      </option>
+
+    </select>
+
+
+    <label>Quantity (KG)</label>
+
+    <input
+      type="number"
+      id="quantity"
+      min="1"
+      value="5"
+      required
+    >
+
+
+    <label>Delivery Address</label>
+
+    <textarea
+      id="address"
+      placeholder="Apna complete address likhein"
+      required
+    ></textarea>
+
+
+    <button
+      type="button"
+      class="location-btn"
+      onclick="getLocation()"
+    >
+      <button>  Meri Location Get Karein </button>
+      <label for="LOCATION">AL-QUTUB TOWN DAHARKI</label>
+       <textarea
+      id="address"
+      
+      required
+    ></textarea>
+      
+    </button>
+
+
+    <p id="locationStatus" ></p>
+    <button onclick="getLocation()">
+  📍 Get My Location
+</button>
+
+<p id="location"></p>
+
+
+    <input type="hidden" id="latitude">
+    <input type="hidden" id="longitude">
+
+
+    <div class="bill">
+
+      <p>
+        Price:
+        <span id="price">Rs. 900</span>
+      </p>
+
+      <p>
+        Delivery:
+        <span id="delivery">Rs. 100</span>
+      </p>
+
+      <h3>
+        Total:
+        <span id="total">Rs. 1000</span>
+      </h3>
+
+    </div>
+
+
+    <button type="submit" class="order-btn">
+      ✅ Place Order
+    </button>
+
+
+    <button
+      type="button"
+      onclick="sendWhatsApp(📞 03202364213)"
+      class="whatsapp-btn"
+    ><a href="03202364213">
+        whatsapp
+        
+  <h2>Online Order</h2>
+
+  <form id="orderForm">
+
+    <label>contact with us on whatsapp</label>
+    ph NO# 03202364213
+    
+    </a>
+    </button>
+
+  </form>
+
+</section>
+
+
+
+<section id="contact" class="contact">
+
+  <h2>Contact Us</h2>
+
+  <p>📞 03202364213</p>
+
+  <p>📍 Your CitY DAHARKI, Pakistan</p>
+
+</section>
+
+
+
+<footer>
+
+  <p>
+    © 2026 Apni Atta Chakki. All Rights Reserved.
+  </p>
+
+</footer>
+
+
+<script src="script.js">
+
+</script>
+<import "./App.css";
+
+</body>
+</html>
